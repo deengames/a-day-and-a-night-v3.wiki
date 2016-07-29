@@ -11,14 +11,15 @@ This page includes three sections:
 - The current king/pharoah (antagonist of sorts) is one such major power.
 - The king's been around for a long time, and he's very powerful (maybe even possessed).
 - Around 100-200 years ago, the Raslei people (the believers of that time) went into shirk after their messenger/mujaddid died. As a result, they were conquered by the king's ancestors. They became slaves, and populate his castle, and the surrounding city, as low-level workers.
-- 40-50 years ago, he personally fought a war against them when one of them neglected his horse, which kicked him, and he almost died.
+- 10-20 years ago, he personally fought a war against them when one of them neglected his horse, which kicked him, and he almost died.
 
 # Backstory
 
 - The Raslei, seeing themselves as the government essentially, rebelled and tried to take over.
 - The coup failed, miserably, although it was a bloody three days of fighting.
 - The king went berserk and demanded that the hero slay 100 of the remaining Raslei slaves as punishment
-- So the hero did, but he saw how helpless they were, civilians all.
+- The king appointed the King's Blade, the most formidable warrior in the land -- our hero.
+- So the hero slaughtered them, but he saw how helpless they were, civilians all.
 - Now, he regrets what he did, and sought the road of repentance.
 - He spoke to an aabid (righteous worshiper / monk) first, who told him it's hopeless, so he killed him.
 - He spoke to a scholar, who encouraged him to turn to good, and leave to a distant village of righteous people, away from the place where he killed so much.
@@ -26,4 +27,29 @@ This page includes three sections:
 
 # Story
 
-TBD
+- Dawn breaks. He works whatever deeds he sees fit -- good or bad. He suspects he is not safe (the king would not leave him free so easily).
+- Exactly 24 hours later, two guards, accompanied by the new King's Blade, reach the village and confront our hero. Unwilling to shed more blood, trapped along a cliff on the mountain, they arrest him.
+- He gets thrown into jail. From here, a fork in the road.
+
+## The Road of Good
+- He struggled and transcended himself. He's a Good Person. Really.
+- The blacksmith comes with his hammer to break him out. And the pub guy. 
+- They used sewers to sneak in. Same way out.
+- As they leave, they find the muaddhin in a fight with a guard. The muaddhin dies, and they have to slay the guard. 
+- They sneak out. Try not to encounter guards, because shedding blood is not cool.
+- They reach the sewer, only to find the King's Blade. He kills the other two villagers.
+- They fight. He loses. But the hero refuses to kill him, leaving him wounded.
+- The king appears. And says he was a fool to think that the King's Blade was strong. He kills the King's Blade.
+
+## The Road of Evil
+- He had more bad deeds than good. He couldn't help but be who he already was for most of his life.
+- He bangs the jail cell repeatedly. The guard yells to quiet down, then comes in to quiet him down.
+- He clobbers the guard, leaves him bleeding on the floor, and runs.
+- He tears through the castle, killing guards, until he reaches the throne room.
+- There, disappointed that he is just a killer, in a last effort to redeem himself, he decides to kill the king and save the Raslei.
+- The King's Blade confronts him and mentions that he burned that village to a crisp. He fights, loses.
+
+## In Either Case
+
+- The king does some crazy magic mojo voodoo evil badness and, literally, sends him flying out through the castle into a distant land. 
+- To be continued?
