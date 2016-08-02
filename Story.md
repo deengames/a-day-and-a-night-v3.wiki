@@ -25,8 +25,6 @@ This page includes three sections:
 - His parents forgave him as they died. and explained that the king is the true villain responsible.
 - Our hero now in an emotional wreck decides to flee and seeks counselling where he meet a scholar. Was advised forgiveness is possible if he returns to Islam.
 - Saying his thanks he flees to another remote village with nothing but his bare clothes and his sword as he doesn't want anything tainted with the evil of his past.
-- He spoke to an aabid (righteous worshiper / monk) first, who told him it's hopeless, so he killed him.
-- He spoke to a scholar, who encouraged him to turn to good, and leave to a distant village of righteous people, away from the place where he killed so much.
 - He left, arriving at a remote village at the start of the game.
 
 # Story
