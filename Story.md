@@ -19,7 +19,12 @@ This page includes three sections:
 - The coup failed, miserably, although it was a bloody three days of fighting. The King dispatched our hero, the current King's Blade, to deal with them.
 - The king then demanded that the hero slay 100 of the remaining Raslei slaves as punishment
 - So the hero slaughtered them, but he saw how helpless they were, civilians all; he realizes why they tried to kill the king.
-- Now, he regrets what he did, and sought the road of repentance.
+- Turning Point: The king sends a few of his men and our hero, the King's Blade, to kill the remaining coup and its affiliates. Among them are the family of our hero.
+- As the hero enters in a building. he sees dying bodies on the floor and two soldiers. He notices that the dying bodies were his family members!
+- The soldiers inform him they were part of the coup and were ordered by the king to kill them. Enraged. he kills the soldiers and speaks to his family. His family, hating what their son/brother has become, cursed him (some of them).
+- His parents forgave him as they died. and explained that the king is the true villain responsible.
+- Our hero now in an emotional wreck decides to flee and seeks counselling where he meet a scholar. Was advised forgiveness is possible if he returns to Islam.
+- Saying his thanks he flees to another remote village with nothing but his bare clothes and his sword as he doesn't want anything tainted with the evil of his past.
 - He spoke to an aabid (righteous worshiper / monk) first, who told him it's hopeless, so he killed him.
 - He spoke to a scholar, who encouraged him to turn to good, and leave to a distant village of righteous people, away from the place where he killed so much.
 - He left, arriving at a remote village at the start of the game.
