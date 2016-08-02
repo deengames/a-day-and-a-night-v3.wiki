@@ -6,3 +6,4 @@
 - He joins the military, gaining trust of the current king (who doesn't have any successors), so that one day he could be the successor. Still a young kid, he fails at various tournmanets and quests.
 - After some time, a powerful evil jinn who has been watching him appears, promising him power in return for worship. He agrees.
 - With new-found power, he rises to the top, gaining trust from his fellow colleagues, villagers and the king. He soon succeeds the kings position, perhaps after poisoning him.
+- Inspired by his evil jinn, who threatens to leave if he doesn't obey, his rule begins a rule of tyranny and terror.
