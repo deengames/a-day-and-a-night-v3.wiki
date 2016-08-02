@@ -15,11 +15,10 @@ This page includes three sections:
 
 # Backstory
 
-- The Raslei, seeing themselves as the government essentially, rebelled and tried to take over.
-- The coup failed, miserably, although it was a bloody three days of fighting.
-- The king went berserk and demanded that the hero slay 100 of the remaining Raslei slaves as punishment
-- The king appointed the King's Blade, the most formidable warrior in the land -- our hero.
-- So the hero slaughtered them, but he saw how helpless they were, civilians all.
+- As the current king ascended to power and evil, The Raslei rebelled and organized a coup to try and get rid of him.
+- The coup failed, miserably, although it was a bloody three days of fighting. The King dispatched our hero, the current King's Blade, to deal with them.
+- The king then demanded that the hero slay 100 of the remaining Raslei slaves as punishment
+- So the hero slaughtered them, but he saw how helpless they were, civilians all; he realizes why they tried to kill the king.
 - Now, he regrets what he did, and sought the road of repentance.
 - He spoke to an aabid (righteous worshiper / monk) first, who told him it's hopeless, so he killed him.
 - He spoke to a scholar, who encouraged him to turn to good, and leave to a distant village of righteous people, away from the place where he killed so much.
