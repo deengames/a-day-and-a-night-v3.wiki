@@ -12,3 +12,9 @@
 - A young boy full of aspirations. He joined the military to help support his family and do good. He worked extremely hard to reach the top. The king notices him and praised him a lot, and gave promotions where necessary.
 - With new-found strength and position, he soon changes in a subtle way. His not as practicing as he used to be, a little lazy, and thinks some works are beneath him. Still a great person but he is quick tempered if the job doesn't get done properly.
 - Trusting the king with his life, he does his work. Our hero also took part in defending against the coup. This was his turning-point (see story)
+
+Based on [this awesome article](http://www.rpgalchemy.com/how-to-make-memorable-player-characters-in-thirty-minutes-or-less/), his characteristics are:
+- Character template: arrogant enemy commander
+- Background hook: turn good and redeem himself for killing 100 of the Raslei
+- Quirks: says "inshaAllah" a lot, fears small creatures, has an unnatural hair colour
+- Catch phrase: "seriously?!"
