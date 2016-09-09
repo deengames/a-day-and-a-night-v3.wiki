@@ -1,6 +1,10 @@
 # 4 Quests
 
-Each should have 3+ things to do. **New characters or not?**
+Each should have 3+ things to do. **New characters,** yes.
+
+- There's a new forest area. move the jinn. There's a guy there, a woodcutter. Do you get his axe, chop the wood, build his house? Is he a werewolf? Something else?
+
+## Brainstorm
 
 - Something like that whale they found, where they're stuck for days
 - Getting stuck for a period of time, eg. on a beach area. SOMETHING to do, or something repetitive to get out.
