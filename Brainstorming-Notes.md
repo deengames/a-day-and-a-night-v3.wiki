@@ -13,7 +13,7 @@ Each should have 3+ things to do. **New characters,** yes.
 - True dreams, fortelling what will happen. Or at least reveal the past.
 - Some guy you can keep giving salams to. Spread salams. Or, an alternate key or something to press.
 - Tahaaduw tahaabuw. A gift shop as a stepping-stone to some quest.
-- **Strong person beating up a smaller person.** You remind him to say authubillah, throw water on him, make him sit down, etc. until he relents.
+- **Strong person beating up a smaller person.** You remind him to say authubillah, throw water on him, make him sit down, etc. until he relents. (Do stuff like going to get water and come back after the first soliloquy, if you talk to him in-between you just go flying backward.)
 
 Random achievements:
 - Pick up five starfish on the beach
