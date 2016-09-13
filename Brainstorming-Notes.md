@@ -6,6 +6,8 @@ Each should have 3+ things to do. **New characters,** yes.
 
 ## Brainstorm
 
+Missed opportunities: bigger forest, bigger cave, more farm-related activities, beach or ocean
+
 - Something like that whale they found, where they're stuck for days
 - Getting stuck for a period of time, eg. on a beach area. SOMETHING to do, or something repetitive to get out.
 - Somewhere where you can have endless battles against some enemy forces. Orcs or something.
